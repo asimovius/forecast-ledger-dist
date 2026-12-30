@@ -1,8 +1,8 @@
 {
-  "anchored_to_last_snapshot_utc": "2026-12-30 07:00:10 UTC",
+  "anchored_to_last_snapshot_utc": "2026-12-30 13:00:11 UTC",
   "call_inception_summary": {
     "pre_production_inherited": 4,
-    "production_born": 25
+    "production_born": 27
   },
   "calls": [
     {
@@ -566,6 +566,26 @@
       "verdict": null
     },
     {
+      "band_hi_usd": 48500,
+      "band_lo_usd": 47200,
+      "call_id": "24h:2026-12-30 22:02 UTC",
+      "direction": "Bearish",
+      "expires_utc": "2026-12-30 22:02:00 UTC",
+      "horizon": "24h",
+      "inception_first_seen_report": "2026-12-30_03-02-02.md",
+      "inception_label_utc": "2026-12-30 07:00 UTC",
+      "inception_provenance": "production",
+      "inception_report": "2026-12-30_03-02-02.md",
+      "inception_snapshot_utc": "2026-12-30 07:00:10 UTC",
+      "outcome_inside": null,
+      "prob_pct": 55,
+      "resolution_lag_hours": null,
+      "resolved_price_usd": null,
+      "resolved_snapshot_utc": null,
+      "status": "open",
+      "verdict": null
+    },
+    {
       "band_hi_usd": 51200,
       "band_lo_usd": 46800,
       "call_id": "7d:2027-01-05 10:02 UTC",
@@ -584,20 +604,40 @@
       "resolved_snapshot_utc": null,
       "status": "open",
       "verdict": null
+    },
+    {
+      "band_hi_usd": 48000,
+      "band_lo_usd": 41500,
+      "call_id": "4w:2027-01-26 22:02 UTC",
+      "direction": "Bearish",
+      "expires_utc": "2027-01-26 22:02:00 UTC",
+      "horizon": "4w",
+      "inception_first_seen_report": "2026-12-30_03-02-02.md",
+      "inception_label_utc": "2026-12-30 07:00 UTC",
+      "inception_provenance": "production",
+      "inception_report": "2026-12-30_03-02-02.md",
+      "inception_snapshot_utc": "2026-12-30 07:00:10 UTC",
+      "outcome_inside": null,
+      "prob_pct": 55,
+      "resolution_lag_hours": null,
+      "resolved_price_usd": null,
+      "resolved_snapshot_utc": null,
+      "status": "open",
+      "verdict": null
     }
   ],
   "corpus": {
-    "declared_calls": 29,
+    "declared_calls": 31,
     "declared_with_unparseable_expiry": 0,
     "report_dirs_scanned": [
       "v3-current",
       "legacy"
     ],
-    "reports_deduped": 302,
-    "reports_with_production_label": 41
+    "reports_deduped": 303,
+    "reports_with_production_label": 42
   },
   "coverage": {
-    "coverage_end_utc": "2026-12-30 07:00 UTC",
+    "coverage_end_utc": "2026-12-30 13:00 UTC",
     "coverage_start_utc": "2026-09-20 18:00 UTC",
     "first_production_report": "2026-09-20_15-52-09.md",
     "pre_production_era_note": "The registry covers the production era only. It starts at the first production-era cycle (the earliest report whose header carries a DB-snapshot label) and does not retro-claim older (pre-production) cycles. Calls stated in pre-production reports but republished under a production DB-snapshot label are flagged inception_provenance=pre-production-inherited.",
@@ -647,7 +687,7 @@
       "hit_rate": 0.6429,
       "min_n": 14,
       "n_inside_band": 9,
-      "n_open": 0,
+      "n_open": 1,
       "n_outside_window": 0,
       "n_resolved": 14
     },
@@ -667,7 +707,7 @@
       "hit_rate": 0.5,
       "min_n": 3,
       "n_inside_band": 1,
-      "n_open": 0,
+      "n_open": 1,
       "n_outside_window": 0,
       "n_resolved": 2
     },
@@ -709,8 +749,8 @@
   },
   "summary": {
     "determinism_note": "byte-identical output expected across runs on the same snapshot archive",
-    "n_calls_total": 29,
-    "n_open": 2,
+    "n_calls_total": 31,
+    "n_open": 4,
     "n_outside_window": 0,
     "n_resolved": 27
   }
