@@ -1,18 +1,18 @@
 {
-  "generated_ts": "2026-12-30 19:00:11 UTC",
+  "generated_ts": "2026-12-31 01:00:17 UTC",
   "registry_start": "2026-09-20 18:00 UTC",
   "horizons": {
     "24h": {
-      "n_graded": 14,
-      "hit_rate": 0.6429,
-      "brier": 0.2402,
+      "n_graded": 15,
+      "hit_rate": 0.6,
+      "brier": 0.2443,
       "baseline_brier": 0.25,
       "armed": true
     },
     "3d": {
-      "n_graded": 6,
-      "hit_rate": 0.6667,
-      "brier": 0.2508,
+      "n_graded": 7,
+      "hit_rate": 0.7143,
+      "brier": 0.2439,
       "baseline_brier": 0.25,
       "armed": false
     },
